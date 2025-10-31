@@ -1,0 +1,12 @@
+
+streamlit==1.39.0
+pandas==2.2.3
+plotly==5.24.1
+python-dotenv==1.0.1
+openai==1.52.2
+numpy==2.1.2
+# For later RAG steps
+chromadb==0.5.5
+sentence-transformers==3.2.1
+tiktoken==0.8.0
+openai==1.52.2

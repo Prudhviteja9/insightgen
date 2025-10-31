@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables & secrets
+.env
+*.key
+*.pem
+
+# Cache & system
+__pycache__/
+.DS_Store
+.streamlit/
